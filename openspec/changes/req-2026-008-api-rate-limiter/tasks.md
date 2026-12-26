@@ -7,8 +7,8 @@
 
 ## 2. 并发隔离实现
 
-- [ ] 2.1 [core] 实现核心模块 `src/features/req-2026-008-api-rate-limiter.mjs` 与单测 `test/req-2026-008-api-rate-limiter.test.mjs`
-- [ ] 2.2 [adapter] 实现适配层 `src/features/req-2026-008-api-rate-limiter-formatter.mjs`、单测与 `USAGE.md`
+- [x] 2.1 [core] 实现核心模块 `src/features/req-2026-008-api-rate-limiter.mjs` 与单测 `test/req-2026-008-api-rate-limiter.test.mjs`
+- [x] 2.2 [adapter] 实现适配层 `src/features/req-2026-008-api-rate-limiter-formatter.mjs`、单测与 `USAGE.md`
 
 ## 3. 独立 CR 与 QA 验收
 
