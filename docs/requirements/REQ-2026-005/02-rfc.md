@@ -52,3 +52,8 @@
   }
 ]
 <!-- SUBTASKS_JSON_END -->
+
+## 6. Diff-to-Doc 校准记录（合并归档）
+
+- 最终合并真实改动共 375 行，核心模块为 `src/features/req-2026-005.mjs` 与 `test/req-2026-005.test.mjs`。
+- 已与本 RFC 的模块清单、接口契约及测试策略核对一致（历经 1 轮方案设计与 1 轮独立 CR）。
