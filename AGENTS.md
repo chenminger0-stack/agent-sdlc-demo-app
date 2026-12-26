@@ -14,3 +14,4 @@
 - [REQ-2026-001] 新模块 `src/features/req-2026-001.mjs` 统一采用显式参数校验（非法类型抛 `TypeError`，超长输入抛 `RangeError`），修改相关接口时需同步更新 `test/req-2026-001.test.mjs`。
 - [REQ-2026-005] 新模块 `src/features/req-2026-005.mjs` 统一采用显式参数校验（非法类型抛 `TypeError`，超长输入抛 `RangeError`），修改相关接口时需同步更新 `test/req-2026-005.test.mjs`。
 - [REQ-2026-006] 新模块 `src/features/req-2026-006.mjs` 统一采用显式参数校验（非法类型抛 `TypeError`，超长输入抛 `RangeError`），修改相关接口时需同步更新 `test/req-2026-006.test.mjs`。
+- [REQ-2026-008] 新模块 `src/features/req-2026-008-api-rate-limiter.mjs` 统一采用显式参数校验（非法类型抛 `TypeError`，超长输入抛 `RangeError`），修改相关接口时需同步更新 `test/req-2026-008-api-rate-limiter.test.mjs`。

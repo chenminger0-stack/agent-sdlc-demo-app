@@ -1,0 +1,4 @@
+schema: spec-driven
+created: 2026-12-26
+requirement_code: REQ-2026-008
+capability: req-2026-008-api-rate-limiter
