@@ -17,9 +17,9 @@ describe('REQ-2026-001 req-2026-001', () => {
     assert.ok(res.inputLength > 0);
   });
 
-  it('handles blank input gracefully', () => {
-    const res = req2026001('   ');
-    assert.equal(res.ok, false);
-    assert.ok(res.error);
+  it('rejects null and oversized input after CR hardening', () => {
+    assert.throws(() => req2026001(null), TypeError);
+    assert.throws(() => req2026001('   '), TypeError);
+    assert.throws(() => req2026001('x'.repeat(5000)), RangeError);
   });
 });
