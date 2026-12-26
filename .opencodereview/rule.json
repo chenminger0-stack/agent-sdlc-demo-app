@@ -1,0 +1,9 @@
+{
+  "rules": [
+    {
+      "path": "src/**/*.mjs",
+      "rule": "When reviewing JavaScript ESM modules under src/, enforce:\n\n## Correctness & Validation\n- Public functions MUST explicitly validate input types (throwing TypeError for invalid types) and enforce upper bounds for unbounded strings/payloads (throwing RangeError).\n- Avoid empty catch blocks; return structured errors or rethrow with context.\n\n## Security & Hygiene\n- NEVER use eval(), new Function(), or shell string interpolation.\n- Keep modules zero-dependency (Node.js built-ins only) and strictly scoped to the assigned requirement.\n\n## Test Coverage\n- Every new or changed module under src/features/ MUST have a corresponding node:test suite under test/ covering both happy paths and boundary/error cases.",
+      "merge_system_rule": true
+    }
+  ]
+}
