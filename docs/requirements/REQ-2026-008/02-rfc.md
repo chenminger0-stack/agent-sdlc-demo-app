@@ -97,3 +97,8 @@
 - [ ] 3.1 通过 Alibaba Open Code Review 混合审查（静态安全扫描 + 独立 Agent CR）
 - [ ] 3.2 通过独立 QA `npm test` 核验与最终人工验收合并
 <!-- OPENSPEC_TASKS_END -->
+
+## 6. Diff-to-Doc 校准记录（合并归档）
+
+- 最终合并真实改动共 600 行，核心模块为 `src/features/req-2026-008-api-rate-limiter.mjs` 与 `test/req-2026-008-api-rate-limiter.test.mjs`。
+- 已与本 RFC 的模块清单、接口契约及测试策略核对一致（历经 1 轮方案设计与 1 轮独立 CR）。

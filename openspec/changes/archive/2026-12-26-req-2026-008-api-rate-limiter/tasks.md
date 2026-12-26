@@ -12,5 +12,5 @@
 
 ## 3. 独立 CR 与 QA 验收
 
-- [ ] 3.1 通过 Alibaba Open Code Review 混合审查（静态安全扫描 + 独立 Agent CR）
-- [ ] 3.2 通过独立 QA `npm test` 核验与最终人工验收合并
+- [x] 3.1 通过 Alibaba Open Code Review 混合审查（静态安全扫描 + 独立 Agent CR）
+- [x] 3.2 通过独立 QA `npm test` 核验与最终人工验收合并
