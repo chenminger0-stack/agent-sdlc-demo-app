@@ -1,7 +1,7 @@
 # REQ-2026-001 使用说明
 
 > 功能：增加请求限流配置解析  
-> 产出子任务：`adapter`（Round 1）
+> 产出子任务：`adapter`（Round 2）
 
 ```js
 import { req2026001 } from './src/features/req-2026-001.mjs';

@@ -1,6 +1,6 @@
 /**
  * REQ-2026-001: 增加请求限流配置解析 — 输出格式化适配层
- * 由并发子任务 [adapter] 在独立 git worktree 中实现 (Round 1)
+ * 由并发子任务 [adapter] 在独立 git worktree 中实现 (Round 2)
  */
 export function formatResultSummary(result) {
   if (!result || typeof result !== 'object') {
